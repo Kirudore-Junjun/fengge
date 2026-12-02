@@ -6024,6 +6024,40 @@ window.ATLAS=window.ATLAS||{}; ATLAS.songs={
     "semitone-key-pivot"
    ],
    "facts": "\u7b14\u8bb0\u81ea\u5df1\u5199\u7684\u7ec3\u4e60\u6750\u6599\uff0c\u53ea\u6709\u548c\u5f26\u4e0e\u901a\u7528\u8282\u594f\u578b\uff0c\u6ca1\u6709\u4efb\u4f55\u4e00\u9996\u7684\u65cb\u5f8b\u3002100 BPM\uff0c47 \u5c0f\u8282\uff1b\u6e32\u67d3\u662f\u7b80\u6613\u5408\u6210\u3002"
+  },
+  {
+   "id": "jaron-shapeshifter",
+   "t": "\u53d8\u5f62\u97f3 \u00b7 \u793a\u8303\uff08Cm11 \u2194 B\u266dm11\uff09",
+   "a": "Jaron Lopez",
+   "al": "Make Chords That Vibe Using Shapeshifter Notes",
+   "y": null,
+   "style": "base",
+   "role": "\u8ddf\u505a\u5de5\u7a0b",
+   "src": [
+    "shapeshifter"
+   ],
+   "feel": "\u9876\u4e0a\u4e00\u5bf9\u97f3\u4e00\u76f4\u5728\u539f\u5730\u53d1\u5149\uff0c\u4e0b\u9762\u7684\u548c\u5f26\u4e00\u660e\u4e00\u6697\u5730\u6362\uff1b\u6700\u540e\u4e24\u5c0f\u8282\u7a81\u7136\u5531\u8d77\u6765\u3002",
+   "hear": "\u6700\u9ad8\u7684 F \u548c\u5b83\u4e0b\u9762\u7684 E\u266d \u4ece\u5934\u5230\u5c3e\u4e0d\u52a8\uff1b\u6bcf\u5c0f\u8282\u540e\u534a F \u4f1a\u518d\u6572\u4e24\u4e0b\uff0c\u4e00\u6b21\u957f\u4e00\u6b21\u77ed\uff0cB\u266dm11 \u4e0a\u9762\u8fd8\u591a\u4e00\u4e2a\u66f4\u9ad8\u7684\u97f3\uff1b\u7b2c 3\u20134 \u5c0f\u8282\u90a3\u4e24\u4e2a\u9ad8\u97f3\u6362\u4e86\u987a\u5e8f\uff1b\u7b2c 7\u20138 \u5c0f\u8282\u4e00\u4e32\u97f3\u722c\u5230\u9ad8\u5904\u518d\u843d\u4e0b\u6765\uff0c\u6700\u540e\u51e0\u4e2a\u97f3\u628a\u4f60\u9001\u56de\u5f00\u5934\u3002",
+   "harm": "Cm11\uff08G2 B\u266d2 D3 E\u266d3 F3\uff09| B\u266dm11\uff08A\u266d2 C3 D\u266d3 E\u266d3 F3\uff0c4& \u63d0\u524d\uff09\u00d73\uff0c\u7b2c 8 \u5c0f\u8282 B\u266dm11 \u5728 1a \u8fdb\u5165\uff1b\u5171\u540c\u97f3 C E\u266d F B\u266d\uff0c\u9876\u97f3 F",
+   "kw": [
+    "\u53d8\u5f62\u97f3",
+    "\u548c\u58f0\u7535\u68af",
+    "\u5171\u540c\u97f3",
+    "\u97f3\u7c07",
+    "\u6f14\u594f\u6cd5",
+    "115 BPM"
+   ],
+   "tech": [
+    "harmonic-elevator",
+    "shapeshifter-pair-top",
+    "symmetric-voicings",
+    "color-energy-balance",
+    "articulation-flip",
+    "expand-and-vary",
+    "melody-reshapes-rhythm",
+    "question-answer-turnaround"
+   ],
+   "facts": "Jaron Lopez \u6559\u7a0b\u91cc\u7684\u793a\u8303\u6bb5\u843d\uff0c\u4e0d\u662f\u6b63\u5f0f\u53d1\u884c\u66f2\u76ee\uff1a115 BPM\u30018 \u5c0f\u8282\u3002\u9644\u5e26 MIDI \u7684\u94a2\u7434\u6309\u89c6\u9891\u622a\u56fe\uff08Ableton \u94a2\u7434\u5377\u5e18\uff09\u8fd8\u539f\uff1b\u7b2c 5\u20136 \u5c0f\u8282\u6309\u5b57\u5e55\u590d\u5236\u7b2c 1\u20132 \u5c0f\u8282\uff1b\u8d1d\u65af\u53ea\u5f39\u6839\u97f3\u3001\u9f13\u662f\u5360\u4f4d\u7684\u3002"
   }
  ],
  "audio": {
@@ -6617,6 +6651,35 @@ window.ATLAS=window.ATLAS||{}; ATLAS.songs={
      "name": "Shovel Knight harmony skeleton.mid",
      "label": "\u548c\u58f0\u9aa8\u67b6 MIDI\uff08Chords / Bass / Arp \u4e09\u8f68\uff09",
      "note": "MIDI \u00b7 100 BPM \u00b7 47 \u5c0f\u8282 \u00b7 \u6bcf\u6bb5\u6709 marker",
+     "mb": 0.01,
+     "play": false
+    }
+   ]
+  },
+  "jaron-shapeshifter": {
+   "song": "Jaron Lopez - Shapeshifter notes (Cm11 / Bbm11)",
+   "files": [
+    {
+     "path": "audio/jaron-shapeshifter/shapeshifter-groove-study.mp3",
+     "name": "Shapeshifter notes - study render.mp3",
+     "label": "\u6574\u6bb5\u8bd5\u542c\uff08\u7b80\u6613\u5408\u6210\u6e32\u67d3\uff09",
+     "note": "MP3 192 kbps \u00b7 8 \u5c0f\u8282\u5faa\u73af\u4e24\u904d \u00b7 \u7ea6 33 \u79d2 \u00b7 \u9f13\u662f\u5360\u4f4d\u7684",
+     "mb": 0.77,
+     "play": true
+    },
+    {
+     "path": "audio/jaron-shapeshifter/shapeshifter-full-arrangement.mid",
+     "name": "Shapeshifter notes - full arrangement.mid",
+     "label": "\u5b8c\u6574 MIDI\uff08\u94a2\u7434\u6309\u622a\u56fe / \u6839\u97f3\u8d1d\u65af / \u5360\u4f4d\u9f13\uff09",
+     "note": "MIDI \u00b7 115 BPM \u00b7 8 \u5c0f\u8282",
+     "mb": 0.01,
+     "play": false
+    },
+    {
+     "path": "audio/jaron-shapeshifter/shapeshifter-voicing-study.mid",
+     "name": "Shapeshifter notes - voicing study.mid",
+     "label": "\u6392\u5217\u56db\u6b65\u5bf9\u7167 MIDI",
+     "note": "MIDI \u00b7 85 BPM \u00b7 \u84dd\u56fe \u2192 \u4e09\u6b65\u6392\u5217\uff0c\u6bcf\u6b65\u4e24\u5c0f\u8282",
      "mb": 0.01,
      "play": false
     }
