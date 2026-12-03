@@ -6058,6 +6058,40 @@ window.ATLAS=window.ATLAS||{}; ATLAS.songs={
     "question-answer-turnaround"
    ],
    "facts": "Jaron Lopez \u6559\u7a0b\u91cc\u7684\u793a\u8303\u6bb5\u843d\uff0c\u4e0d\u662f\u6b63\u5f0f\u53d1\u884c\u66f2\u76ee\uff1a115 BPM\u30018 \u5c0f\u8282\u3002\u9644\u5e26 MIDI \u7684\u94a2\u7434\u6309\u89c6\u9891\u622a\u56fe\uff08Ableton \u94a2\u7434\u5377\u5e18\uff09\u8fd8\u539f\uff1b\u7b2c 5\u20136 \u5c0f\u8282\u6309\u5b57\u5e55\u590d\u5236\u7b2c 1\u20132 \u5c0f\u8282\uff1b\u8d1d\u65af\u53ea\u5f39\u6839\u97f3\u3001\u9f13\u662f\u5360\u4f4d\u7684\u3002"
+  },
+  {
+   "id": "jaron-vibey-recipe",
+   "t": "\u6c1b\u56f4\u611f\u79d8\u65b9 \u00b7 \u793a\u8303\uff08Cm11 \u00b7 Dm11 \u00b7 Fm11 \u00b7 Gm11\uff09",
+   "a": "Jaron Lopez",
+   "al": "Secret Recipe of Vibey Music",
+   "y": null,
+   "style": "neosoul",
+   "role": "\u8ddf\u505a\u5de5\u7a0b",
+   "src": [
+    "vibey-recipe"
+   ],
+   "feel": "\u6e29\u6696\u3001\u6a21\u7cca\u7684\u7535\u94a2\u4e00\u76f4\u5728\u6643\uff0c\u548c\u5f26\u6362\u4e86\u4f60\u51e0\u4e4e\u6ca1\u6ce8\u610f\u5230\uff1b\u56db\u6bb5\u4e4b\u540e\u624d\u53d1\u73b0\u8fd9\u662f\u4e00\u4e2a\u5b8c\u6574\u7684\u6bb5\u843d\u3002",
+   "hear": "\u7535\u94a2\u6700\u9ad8\u7684\u97f3\u5927\u90e8\u5206\u65f6\u95f4\u505c\u5728 G\uff1b\u4e3b\u97f3\u5408\u6210\u5668\u5148\u5728 G \u548c F \u4e4b\u95f4\u6765\u56de\uff0c\u518d\u4e0a\u884c\u5230\u9ad8\u5904\uff1b\u7b2c\u4e8c\u904d\u6700\u540e\u4e00\u4e2a\u548c\u5f26\u53d8\u5f97\u5f88\u201c\u8fa3\u201d\uff0c\u628a\u4f60\u63a8\u56de\u5f00\u5934\uff1b\u540e\u534a\u6bb5\u65cb\u5f8b\u6362\u6210 C \u548c D\uff1b\u8d1d\u65af\u5728\u540e\u4e24\u5c0f\u8282\u8df3\u5230\u9ad8\u5904\u5531\u3002",
+   "harm": "Cm11 | Dm11 | Fm11 | Gm11\uff08\u6bcf\u4e2a\u4e24\u5c0f\u8282\uff0c\u540e\u4e09\u4e2a\u63d0\u524d\u4e00\u4e2a\u516b\u5206\uff09\uff0c\u7b2c\u4e8c\u904d Gm11 \u2192 G7\u266f5\u266f9\uff1b\u9876\u97f3 G G G F",
+   "kw": [
+    "\u6c34\u5f69",
+    "\u91ce\u517d\u6d3e",
+    "\u70df\u5e55",
+    "\u548c\u5f26\u5c31\u662f\u97f3\u9636",
+    "\u5473\u9053\u6d53\u6de1",
+    "\u5c5e\u548c\u5f26"
+   ],
+   "tech": [
+    "color-vs-texture",
+    "top-note-smokescreen",
+    "top-common-refresh",
+    "chord-is-scale",
+    "note-flavor-spectrum",
+    "bass-approach-rule",
+    "carve-chord-shapes",
+    "every-other-dominant"
+   ],
+   "facts": "Jaron Lopez \u6559\u7a0b\u91cc\u7684\u793a\u8303\u6bb5\u843d\uff0c\u4e0d\u662f\u6b63\u5f0f\u53d1\u884c\u66f2\u76ee\uff1a32 \u5c0f\u8282\u7ea6 48 \u79d2\uff08\u6309 8 \u5c0f\u8282 12 \u79d2\u63a8\u7b97\u7ea6 160 BPM\uff09\u3002\u89c6\u9891\u6ca1\u6709\u622a\u56fe\uff1b\u9644\u5e26 MIDI \u91cc Cm11\u3001Dm11 \u7684\u6392\u5217\u6309\u5b57\u5e55\uff0cFm11\u3001Gm11\u3001G7\u266f5\u266f9 \u7684\u6392\u5217\u548c\u65cb\u5f8b\u3001\u8d1d\u65af\u3001\u5409\u4ed6\u662f\u7b14\u8bb0\u6309\u539f\u5219\u8bbe\u8ba1\u7684\uff0c\u9f13\u662f\u5360\u4f4d\u7684\u3002"
   }
  ],
  "audio": {
@@ -6680,6 +6714,35 @@ window.ATLAS=window.ATLAS||{}; ATLAS.songs={
      "name": "Shapeshifter notes - voicing study.mid",
      "label": "\u6392\u5217\u56db\u6b65\u5bf9\u7167 MIDI",
      "note": "MIDI \u00b7 85 BPM \u00b7 \u84dd\u56fe \u2192 \u4e09\u6b65\u6392\u5217\uff0c\u6bcf\u6b65\u4e24\u5c0f\u8282",
+     "mb": 0.01,
+     "play": false
+    }
+   ]
+  },
+  "jaron-vibey-recipe": {
+   "song": "Jaron Lopez - Vibey recipe (Cm11 / Dm11 / Fm11 / Gm11)",
+   "files": [
+    {
+     "path": "audio/jaron-vibey-recipe/vibey-groove-study.mp3",
+     "name": "Vibey recipe - study render.mp3",
+     "label": "\u6574\u6bb5\u8bd5\u542c\uff08\u7b80\u6613\u5408\u6210\u6e32\u67d3\uff09",
+     "note": "MP3 192 kbps \u00b7 32 \u5c0f\u8282\u7ea6 48 \u79d2 \u00b7 \u90e8\u5206\u4e3a\u8bbe\u8ba1\uff0c\u9f13\u662f\u5360\u4f4d\u7684",
+     "mb": 1.11,
+     "play": true
+    },
+    {
+     "path": "audio/jaron-vibey-recipe/vibey-full-arrangement.mid",
+     "name": "Vibey recipe - full arrangement.mid",
+     "label": "\u5b8c\u6574 MIDI\uff08Rhodes / \u4e3b\u97f3 / \u8d1d\u65af / \u5409\u4ed6 / \u5360\u4f4d\u9f13\uff09",
+     "note": "MIDI \u00b7 160 BPM\uff08\u63a8\u7b97\uff09 \u00b7 32 \u5c0f\u8282",
+     "mb": 0.01,
+     "play": false
+    },
+    {
+     "path": "audio/jaron-vibey-recipe/vibey-voicing-study.mid",
+     "name": "Vibey recipe - voicing study.mid",
+     "label": "\u8d28\u611f\u4e0e\u70df\u5e55\u5bf9\u7167 MIDI",
+     "note": "MIDI \u00b7 Cm11 \u4e09\u79cd\u6392\u5217 + Cm11 \u2192 Dm11 \u4e24\u79cd\u505a\u6cd5",
      "mb": 0.01,
      "play": false
     }
