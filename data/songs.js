@@ -6157,6 +6157,41 @@ window.ATLAS=window.ATLAS||{}; ATLAS.songs={
     "drop-one-new"
    ],
    "facts": "\u7b14\u8bb0\u81ea\u5df1\u5199\u7684\u7ec3\u4e60\u6750\u6599\uff0c\u6ca1\u6709\u4f7f\u7528\u89c6\u9891\u91cc\u7684\u97f3\u7b26\u6216\u91c7\u6837\u3002130 BPM\uff0c40 \u5c0f\u8282\uff1b\u6e32\u67d3\u662f\u7b80\u6613\u5408\u6210\uff0cbreak \u4e5f\u662f\u5408\u6210\u7684\u9f13\u3002"
+  },
+  {
+   "id": "six-basslines-study",
+   "t": "\u516d\u79cd\u821e\u66f2\u8d1d\u65af \u00b7 \u5bf9\u7167\u8bd5\u542c",
+   "a": "\u98ce\u683c\u56fe\u8c31\u7ec3\u4e60",
+   "al": "\u516d\u79cd\u821e\u66f2\u8d1d\u65af\u624b\u518c\uff08\u7b14\u8bb0\u9644\u5e26\uff09",
+   "y": null,
+   "style": "base",
+   "role": "\u8ddf\u505a\u5de5\u7a0b",
+   "src": [
+    "dance-basslines"
+   ],
+   "feel": "\u540c\u4e00\u4e2a\u5e95\u9f13\uff0c\u6362\u516d\u4e2a\u4eba\u6765\u5f39\u8d1d\u65af\u3002",
+   "hear": "\u6bcf\u79cd\u5148\u57fa\u7840 4 \u5c0f\u8282\uff0c\u518d\u53d8\u594f 4 \u5c0f\u8282\u30020:00 Deep house\uff1b0:16 Classic house\uff1b0:31 Tech house\uff1b0:46 Rave\uff1b1:00 Disco\uff08\u540e\u534a\u5347\u516b\u5ea6\uff09\uff1b1:16 Garage\uff08\u540e\u534a\u7b2c\u4e8c\u4e2a\u957f\u97f3\u665a\u4e00\u62cd\u8fdb\uff09\u3002",
+   "harm": "\u5404\u6bb5\u4e3b\u97f3\uff1aF\u3001E\u3001D\u266f\u3001C\u3001A\u3001F\uff1b\u90fd\u6ca1\u6709\u548c\u5f26",
+   "kw": [
+    "\u8d1d\u65af",
+    "deep house",
+    "classic house",
+    "tech house",
+    "rave",
+    "disco",
+    "garage",
+    "\u4fa7\u94fe",
+    "\u53d8\u594f"
+   ],
+   "tech": [
+    "bass-three-notes",
+    "low-octave-drop",
+    "long-short-bass",
+    "walk-then-octave",
+    "late-long-note",
+    "variation-ladder"
+   ],
+   "facts": "\u53e5\u5b50\u662f\u7b14\u8bb0\u81ea\u5df1\u5199\u7684\uff0c\u53ea\u6cbf\u7528\u4e86\u89c6\u9891\u91cc\u63d0\u5230\u7684\u97f3\u540d\u548c\u901f\u5ea6\uff1b\u89c6\u9891\u6ca1\u8bf4\u901f\u5ea6\u7684\u6bb5\u843d\u7528\u4e86\u8be5\u98ce\u683c\u7684\u5e38\u89c1\u901f\u5ea6\u300248 \u5c0f\u8282\uff1b\u97f3\u8272\u662f\u7b80\u6613\u5408\u6210\uff0c\u4e0d\u662f Live \u9884\u8bbe\u3002"
   }
  ],
  "audio": {
@@ -6850,6 +6885,27 @@ window.ATLAS=window.ATLAS||{}; ATLAS.songs={
      "name": "20 minute groove study.mid",
      "label": "\u5e95\u9f13\u3001\u8d1d\u65af\u3001acid\u3001\u957f\u97f3 MIDI",
      "note": "MIDI \u00b7 130 BPM \u00b7 \u6bcf\u6bb5\u6709 marker",
+     "mb": 0.01,
+     "play": false
+    }
+   ]
+  },
+  "six-basslines-study": {
+   "song": "Six dance basslines (study)",
+   "files": [
+    {
+     "path": "audio/six-basslines-study/six-basslines-study.mp3",
+     "name": "Six dance basslines - study render.mp3",
+     "label": "\u516d\u79cd\u8d1d\u65af\u5bf9\u7167\u8bd5\u542c\uff08\u7b80\u6613\u5408\u6210\u6e32\u67d3\uff09",
+     "note": "MP3 192 kbps \u00b7 48 \u5c0f\u8282 \u00b7 \u7ea6 1 \u5206 31 \u79d2",
+     "mb": 2.18,
+     "play": true
+    },
+    {
+     "path": "audio/six-basslines-study/six-basslines-study.mid",
+     "name": "Six dance basslines study.mid",
+     "label": "\u516d\u6761\u8d1d\u65af MIDI",
+     "note": "MIDI \u00b7 \u542b\u901f\u5ea6\u53d8\u5316 \u00b7 \u6bcf\u6bb5\u6709 marker",
      "mb": 0.01,
      "play": false
     }

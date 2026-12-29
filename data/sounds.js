@@ -627,6 +627,78 @@ window.ATLAS=window.ATLAS||{}; ATLAS.sounds={
    "k": "t"
   },
   {
+   "c": "\u4f4e\u97f3",
+   "n": "Deep house FM \u8d1d\u65af",
+   "e": "\u5706\u3001\u77ed\u3001\u6709\u8868\u60c5",
+   "o": "Live \u9884\u8bbe Basic FM House Bass\n\u6ce2\u5f62\u4f4d\u7f6e\u5f80\u4e0b\u62c9\uff0cFM \u91cf\u7ea6 45%",
+   "f": "\u9ed8\u8ba4",
+   "v": "\u97f3\u7b26\u5168\u77ed",
+   "d": "\u65e0\uff1b\u9760\u4f4e\u516b\u5ea6\u8df3\u505a\u8868\u60c5",
+   "x": "\u4fa7\u94fe\uff08Kickstart \u6216 Compressor\uff09",
+   "m": "dance-basslines",
+   "k": "t"
+  },
+  {
+   "c": "\u4f4e\u97f3",
+   "n": "\u98ce\u7434\u8d1d\u65af",
+   "e": "classic house \u00b7 Korg M1 \u5473",
+   "o": "Live \u9884\u8bbe Basic Organ Bass\uff1b\u539f\u578b\u662f M1 \u7684 Organ 2\n\u81ea\u5df1\u505a\uff1a\u6b63\u5f26\u52a0\u7b2c 2\u30013\u30014 \u6cdb\u97f3\uff0c\u97f3\u5934\u52a0\u4e00\u70b9\u7b2c 8 \u6cdb\u97f3",
+   "f": "\u5173",
+   "v": "A \u6700\u77ed\uff0cS \u9ad8\uff0c\u97f3\u5934\u6cdb\u97f3 D \u7ea6 50 ms",
+   "d": "\u65e0",
+   "x": "\u4fa7\u94fe\uff1b\u548c\u5f26\u591a\u65f6\u68c0\u67e5 200\u2013500 Hz",
+   "m": "dance-basslines",
+   "k": "n"
+  },
+  {
+   "c": "\u4f4e\u97f3",
+   "n": "Tech house \u539a sub",
+   "e": "deep, subby \u00b7 \u80f8\u53e3\u611f\u53d7",
+   "o": "Live \u9884\u8bbe Housy Bass",
+   "f": "\u9ed8\u8ba4",
+   "v": "\u957f\u97f3\u548c\u6781\u77ed\u97f3\u6df7\u7528",
+   "d": "\u65e0",
+   "x": "\u4fa7\u94fe\uff1b\u624b\u673a\u4e0a\u542c\u4e0d\u89c1\u5c31\u52a0\u4e00\u70b9 Saturator",
+   "m": "dance-basslines",
+   "k": "t"
+  },
+  {
+   "c": "\u4f4e\u97f3",
+   "n": "Lately Bass",
+   "e": "rave \u00b7 90 \u5e74\u4ee3\u77ed\u62e8\u5f26",
+   "o": "Yamaha TX81Z \u9884\u8bbe C15\uff0c\u6216\u540c\u540d\u590d\u523b\u97f3\u8272",
+   "f": "\u9ed8\u8ba4",
+   "v": "\u77ed\uff0c\u6309\u8282\u594f\u6539\u957f\u77ed",
+   "d": "\u65e0\uff1b\u53ea\u5f39\u4e24\u4e2a\u97f3",
+   "x": "\u4fa7\u94fe\uff1b\u4e0a\u9762\u7559\u7ed9\u5927\u5408\u6210\u5668",
+   "m": "dance-basslines",
+   "k": "t"
+  },
+  {
+   "c": "\u4f4e\u97f3",
+   "n": "\u65e0\u54c1\u8d1d\u65af",
+   "e": "\u50cf\u771f\u4eba\u5728\u5f39",
+   "o": "Live \u641c Fretless",
+   "f": "\u9ed8\u8ba4",
+   "v": "\u4e2d\u7b49\u957f\u5ea6\uff0c\u97f3\u95f4\u53ef\u6ed1",
+   "d": "\u6cbf\u97f3\u9636\u8d70\uff0c\u9694\u4e00\u4e2a\u97f3\u5347\u516b\u5ea6",
+   "x": "\u4fa7\u94fe\uff1b\u8f7b\u538b\u7f29",
+   "m": "dance-basslines",
+   "k": "t"
+  },
+  {
+   "c": "\u4f4e\u97f3",
+   "n": "Garage \u6697 Reese",
+   "e": "deep, dark \u00b7 \u957f\u97f3\u6eda\u52a8",
+   "o": "Live \u9884\u8bbe Reese Classic",
+   "f": "Cutoff \u5f80\u4e0b\u62c9\u5230\u53ea\u5269\u4f4e\u5904",
+   "v": "\u4e00\u4e2a\u957f\u97f3",
+   "d": "\u9760\u8d77\u97f3\u4f4d\u7f6e\u505a\u53d8\u5316\uff1b\u5957 Swing 16",
+   "x": "Compressor \u4fa7\u94fe\uff0c\u7531\u5e95\u9f13\u89e6\u53d1",
+   "m": "dance-basslines",
+   "k": "t"
+  },
+  {
    "c": "\u548c\u5f26\u4e0e\u952e\u76d8",
    "n": "FM \u7535\u94a2\u7434",
    "e": "\u8f7b\u5f39\u5706\u3001\u91cd\u5f39\u4eae",
