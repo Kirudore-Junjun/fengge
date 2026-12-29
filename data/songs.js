@@ -6124,6 +6124,39 @@ window.ATLAS=window.ATLAS||{}; ATLAS.songs={
     "osc-fifth"
    ],
    "facts": "\u7b14\u8bb0\u81ea\u5df1\u5199\u7684\u7ec3\u4e60\u6750\u6599\uff0c\u6ca1\u6709\u4f7f\u7528\u6559\u7a0b\u5de5\u7a0b\u91cc\u7684\u65cb\u5f8b\u6216\u91c7\u6837\u3002130 BPM\uff0c32 \u5c0f\u8282\uff1b\u6e32\u67d3\u662f\u7b80\u6613\u5408\u6210\u3002MIDI \u6700\u540e\u4e00\u6bb5\u662f\u6ca1\u8fc7\u7436\u97f3\u5668\u7684\u539f\u59cb\u53e5\u5b50\uff0c\u53ef\u4ee5\u76f4\u63a5\u5582\u7ed9\u81ea\u5df1\u7684\u7436\u97f3\u5668\u3002"
+  },
+  {
+   "id": "twenty-min-study",
+   "t": "20 \u5206\u949f\u5f8b\u52a8 \u00b7 \u5206\u6b65\u8bd5\u542c",
+   "a": "\u98ce\u683c\u56fe\u8c31\u7ec3\u4e60",
+   "al": "Josh Baker 20 \u5206\u949f\u624b\u518c\uff08\u7b14\u8bb0\u9644\u5e26\uff09",
+   "y": null,
+   "style": "minimal-house",
+   "role": "\u8ddf\u505a\u5de5\u7a0b",
+   "src": [
+    "josh-20min"
+   ],
+   "feel": "\u4ece\u4e00\u4e2a\u5e72\u5df4\u5df4\u7684\u5e95\u9f13\uff0c\u5230\u4f1a\u8ba9\u4eba\u70b9\u5934\uff0c\u518d\u5230\u6253\u5f00\u3002",
+   "hear": "0:00 \u53ea\u6709\u5e95\u9f13\uff1b0:07 \u5e95\u9f13\u6709\u53e5\u5b50\uff1b0:15 \u76d6\u4e0a loop\uff1b0:22 clap\u3001\u964d\u8c03\u519b\u9f13\u3001shaker\uff1b0:30 \u8d1d\u65af\u8fdb\uff0cloop \u9759\u97f3\uff1b0:37 acid \u5168\u662f C\uff1b0:44 acid \u6709\u97f3\u9ad8 + \u5f00\u9572\uff1b0:52 breakdown\uff0c\u6ee4\u6ce2\u5f80\u4e0b\u3001\u566a\u58f0\u4e0a\u5347\uff1b0:59 drop\uff0c\u591a\u4e86 ride\u3002",
+   "harm": "C \u5c0f\u8c03\uff1aC\u3001D\u3001E\u266d\u3001F\u3001B\u266d\uff1b\u6ca1\u6709\u548c\u5f26\u8fdb\u884c",
+   "kw": [
+    "break",
+    "acid",
+    "303",
+    "C \u5c0f\u8c03",
+    "breakdown",
+    "drop",
+    "130 BPM"
+   ],
+   "tech": [
+    "loop-igniter",
+    "kick-phrase-variation",
+    "layer-low-snare",
+    "note-length-groove",
+    "one-note-acid",
+    "drop-one-new"
+   ],
+   "facts": "\u7b14\u8bb0\u81ea\u5df1\u5199\u7684\u7ec3\u4e60\u6750\u6599\uff0c\u6ca1\u6709\u4f7f\u7528\u89c6\u9891\u91cc\u7684\u97f3\u7b26\u6216\u91c7\u6837\u3002130 BPM\uff0c40 \u5c0f\u8282\uff1b\u6e32\u67d3\u662f\u7b80\u6613\u5408\u6210\uff0cbreak \u4e5f\u662f\u5408\u6210\u7684\u9f13\u3002"
   }
  ],
  "audio": {
@@ -6795,6 +6828,27 @@ window.ATLAS=window.ATLAS||{}; ATLAS.songs={
      "path": "audio/groove-seq-study/groove-seq-study.mid",
      "name": "Groove sequence study.mid",
      "label": "\u56db\u6761\u5e8f\u5217 MIDI + \u539f\u59cb\u53e5\u5b50",
+     "note": "MIDI \u00b7 130 BPM \u00b7 \u6bcf\u6bb5\u6709 marker",
+     "mb": 0.01,
+     "play": false
+    }
+   ]
+  },
+  "twenty-min-study": {
+   "song": "20 minute groove - step by step (study)",
+   "files": [
+    {
+     "path": "audio/twenty-min-study/twenty-min-study.mp3",
+     "name": "20 minute groove - study render.mp3",
+     "label": "\u4e5d\u6bb5\u5206\u6b65\u8bd5\u542c\uff08\u7b80\u6613\u5408\u6210\u6e32\u67d3\uff09",
+     "note": "MP3 192 kbps \u00b7 40 \u5c0f\u8282 \u00b7 \u7ea6 1 \u5206 17 \u79d2",
+     "mb": 1.85,
+     "play": true
+    },
+    {
+     "path": "audio/twenty-min-study/twenty-min-study.mid",
+     "name": "20 minute groove study.mid",
+     "label": "\u5e95\u9f13\u3001\u8d1d\u65af\u3001acid\u3001\u957f\u97f3 MIDI",
      "note": "MIDI \u00b7 130 BPM \u00b7 \u6bcf\u6bb5\u6709 marker",
      "mb": 0.01,
      "play": false

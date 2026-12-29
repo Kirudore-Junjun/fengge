@@ -303,6 +303,30 @@ window.ATLAS=window.ATLAS||{}; ATLAS.sounds={
    "k": "n"
   },
   {
+   "c": "\u4e3b\u594f\u4e0e\u65cb\u5f8b",
+   "n": "\u9897\u7c92\u6b63\u5f26\u5c0f\u53e5",
+   "e": "\u5e72\u51c0\u53c8\u6709\u70b9\u65e7",
+   "o": "Operator\uff0c\u6b63\u5f26",
+   "f": "\u5173",
+   "v": "Release \u7528 LFO \u5fae\u52a8\uff08\u63a8\u65ad\uff09",
+   "d": "Max for Live LFO",
+   "x": "MicroShift \u52a0\u5bbd \u2192 Redux \u964d\u91c7\u6837",
+   "m": "josh-20min",
+   "k": "t"
+  },
+  {
+   "c": "\u4e3b\u594f\u4e0e\u65cb\u5f8b",
+   "n": "\u8be1\u5f02\u957f\u97f3 Topline",
+   "e": "spooky",
+   "o": "Omnisphere\uff0c\u641c \u201cspook\u201d \u7c7b lead",
+   "f": "Auto Filter \u4f4e\u901a\u5f80\u4e0b\u6536",
+   "v": "\u5199\u6210\u957f\u97f3",
+   "d": "\u6ee4\u6ce2\u81ea\u52a8\u5316",
+   "x": "\u592a\u50cf\u7ba1\u5f26\u4e50\u5c31\u518d\u6536\u9ad8\u9891\uff1b\u653e\u5728 breakdown",
+   "m": "josh-20min",
+   "k": "t"
+  },
+  {
    "c": "\u4f4e\u97f3",
    "n": "Sub \u6b63\u5f26\u4f4e\u97f3",
    "e": "\u53ea\u6709\u9707\u52a8\uff0c\u6ca1\u6709\u97f3\u8272",
@@ -577,6 +601,30 @@ window.ATLAS=window.ATLAS||{}; ATLAS.sounds={
    "x": "Saturator",
    "m": "climbing-listen",
    "k": "n"
+  },
+  {
+   "c": "\u4f4e\u97f3",
+   "n": "Acid \u7ebf\uff1a\u5148\u8282\u594f\u540e\u97f3\u9ad8",
+   "e": "303 \u00b7 \u91cd\u97f3\u3001\u6ed1\u97f3\u3001\u7a7a\u62cd",
+   "o": "ABL3\uff08TB-303 \u6a21\u62df\uff09\n\u8f7d\u5165 Electro \u7c7b\u8282\u594f\u578b\uff0c\u97f3\u9ad8\u5148\u5168\u6539\u6210 C",
+   "f": "\u4f4e\u901a\uff0c\u5171\u632f\u9ad8\n\u622a\u6b62\u9891\u7387\u5168\u7a0b\u81ea\u52a8\u5316",
+   "v": "\u6309 303 \u81ea\u5e26",
+   "d": "\u91cd\u97f3\u63a8\u6ee4\u6ce2\uff1b\u6ed1\u97f3\u8fde\u4e24\u4e2a\u97f3\n\u518d\u6362\u8fdb E\u266d\u3001F\u3001D",
+   "x": "\u8f7b Echo\uff1b\u4ece\u5934\u5230\u5c3e\u5f55 Cutoff \u81ea\u52a8\u5316",
+   "m": "josh-20min",
+   "k": "t"
+  },
+  {
+   "c": "\u4f4e\u97f3",
+   "n": "House \u5355\u97f3\u8d1d\u65af",
+   "e": "\u77ed\u3001\u6709\u5f39\u6027",
+   "o": "Trilian\uff0c\u6311\u4e00\u4e2a\u987a\u624b\u7684\u9884\u8bbe",
+   "f": "\u9ed8\u8ba4",
+   "v": "\u97f3\u7b26\u957f\u77ed\u4e0d\u4e00\n\u6574\u4f53\u529b\u5ea6\u8c03\u4f4e",
+   "d": "\u65e0",
+   "x": "\u72ec\u594f\u65f6\u53ef\u52a0 Echo\uff1bacid \u8fdb\u6765\u540e\u62ff\u6389\u5ef6\u8fdf\uff0c\u6539\u5355\u58f0\u9053",
+   "m": "josh-20min",
+   "k": "t"
   },
   {
    "c": "\u548c\u5f26\u4e0e\u952e\u76d8",
@@ -1057,6 +1105,42 @@ window.ATLAS=window.ATLAS||{}; ATLAS.sounds={
    "x": "Glue \u603b\u7ebf + \u4e00\u70b9 Saturator",
    "m": "kidfortoday-listen",
    "k": "n"
+  },
+  {
+   "c": "\u9f13\u4e0e\u6253\u51fb",
+   "n": "\u4f1a\u52a8\u7684\u53cd\u62cd Shaker",
+   "e": "\u9f13\u4e00\u5f00\u59cb\u5c31\u6709\u8fd0\u52a8",
+   "o": "Shaker \u91c7\u6837\uff0c\u653e\u5728\u53cd\u62cd",
+   "f": "Echo \u91cc\u4f4e\u5207",
+   "v": "\u91c7\u6837\u539f\u6837",
+   "d": "Echo \u7684\u8c03\u5236",
+   "x": "Echo \u8c03\u5236\u7c7b\u9884\u8bbe\uff08\u5e26 Flange \u7684\u4e00\u4e2a\uff09\uff0c\u6e7f\u5ea6\u6536\u4e00\u70b9",
+   "m": "josh-20min",
+   "k": "t"
+  },
+  {
+   "c": "\u9f13\u4e0e\u6253\u51fb",
+   "n": "Clap \u53e0\u964d\u8c03\u519b\u9f13",
+   "e": "\u9ad8\u7684\u7ed9\u8d77\u97f3\uff0c\u4f4e\u7684\u7ed9\u8eab\u4f53",
+   "o": "Clap \u91c7\u6837 + \u519b\u9f13\u91c7\u6837",
+   "f": "\u4e0d\u4fee EQ",
+   "v": "\u91c7\u6837\u539f\u6837",
+   "d": "\u519b\u9f13\u5f80\u4e0b\u8c03",
+   "x": "\u9700\u8981\u7a7a\u95f4\u65f6\u4e00\u8d77\u9001\u77ed\u6df7\u54cd",
+   "m": "josh-20min",
+   "k": "t"
+  },
+  {
+   "c": "\u9f13\u4e0e\u6253\u51fb",
+   "n": "\u7d27\u7684 break",
+   "e": "\u50cf\u5531\u7247\u52a0\u901f",
+   "o": "Break \u91c7\u6837\uff0cWarp \u9009 Re-Pitch",
+   "f": "\u6309\u9700\u8981\u4f4e\u5207\u7ed9\u5e95\u9f13\u8ba9\u8def",
+   "v": "\u5bfc\u51fa\u540e\u7528 Beats \u6a21\u5f0f\u6536\u77ed\u4f59\u97f3",
+   "d": "\u65e0",
+   "x": "\u9759\u97f3\u68c0\u9a8c\u81ea\u5df1\u7684\u9f13\uff1b\u524d\u594f\u518d\u653e\u51fa\u6765",
+   "m": "josh-20min",
+   "k": "t"
   },
   {
    "c": "\u7279\u6548\u4e0e\u8f6c\u573a",
