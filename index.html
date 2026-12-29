@@ -99,6 +99,16 @@ th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);verti
 th{font-size:12px;letter-spacing:.06em;color:var(--muted);font-weight:500}
 tr:last-child td{border-bottom:0}
 td.mono,.mono{font-family:var(--f-mono);font-size:13px;font-variant-numeric:tabular-nums}
+.snd{table-layout:fixed;font-size:13px;min-width:940px}
+.snd td{white-space:pre-line;line-height:1.55;padding:10px;overflow-wrap:anywhere}
+.snd td:first-child{white-space:normal;background:var(--panel);position:sticky;left:0}
+.snd b{display:block;font-size:14.5px;font-weight:600}
+.snd .e,.sndc .e{display:block;color:var(--muted);font-size:12.5px}
+.snd .src,.sndc .src{display:block;margin-top:6px;font-size:12px}
+.snd tr.g td{font-size:12px;color:var(--muted);background:var(--bg);padding:6px 10px}
+.sndc dl{margin:0;display:grid;grid-template-columns:44px minmax(0,1fr);gap:6px 10px;font-size:14px}
+.sndc dt{color:var(--muted);font-size:12.5px;padding-top:2px}
+.sndc dd{margin:0;white-space:pre-line;overflow-wrap:anywhere}
 .steps{counter-reset:s;display:flex;flex-direction:column;gap:12px;list-style:none;padding:0;margin:0}
 .steps>li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px}
 .steps>li::before{content:counter(s,decimal-leading-zero);font-family:var(--f-mono);font-size:18px;color:var(--accent)}
@@ -449,9 +459,10 @@ async function doDownload(btn){
 const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 let done=store.get("atlas-done",{});
 let curStyle="all", curCat="全部";
-const VIEWS=[["home","总览"],["manuals","手册库"],["songs","曲目库"],["techniques","技巧索引"],["path","学习路线"],["stuck","卡点与对策"],["ref","设备与速查"],["add","添加新风格"]];
+const VIEWS=[["home","总览"],["manuals","手册库"],["songs","曲目库"],["techniques","技巧索引"],["sounds","音色配方"],["path","学习路线"],["stuck","卡点与对策"],["ref","设备与速查"],["add","添加新风格"]];
 const ALIAS={devices:["ref","devices"],cheats:["ref","cheats"],listen:["songs",null]};
-let refTab="devices";
+let refTab="devices", sndCat="全部";
+let SOUNDS=[],SWORDS=[];
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const view=document.getElementById("view");
 
@@ -577,6 +588,22 @@ function vCheats(){
    ${CHEATS.map(r=>`<tr><td>${esc(r[0])}</td><td class="mono">${esc(r[1])}</td><td style="color:var(--muted)">${esc(r[2])}</td></tr>`).join("")}</tbody></table></div>
 `;
 }
+const S_K={p:"工程实测",t:"教程口述",n:"建议起点"};
+const S_F=[["o","音源"],["f","滤波"],["v","包络"],["d","调制"],["x","效果"]];
+const sndSrc=s=>`<span class="src">${S_K[s.k]} · ${manualLink(s.m)}</span>`;
+function sndTable(list,hl,group){
+  hl=hl||esc;let g="";
+  if(isM())return `<ul class="drill sndc">${list.map(s=>`<li><details><summary><span class="nm"><b>${hl(s.n)}</b><span>${hl(s.e)}</span></span><span class="rt">${esc(s.o.split(/[\n，（ ]/)[0])}</span></summary><div class="dd"><dl>${S_F.map(([k,n])=>`<dt>${n}</dt><dd>${hl(s[k])}</dd>`).join("")}</dl>${sndSrc(s)}</div></details></li>`).join("")}</ul>`;
+  return `<div class="tbl"><table class="snd"><colgroup><col style="width:16%"><col style="width:21%"><col style="width:13%"><col style="width:14%"><col style="width:16%"><col style="width:20%"></colgroup><thead><tr><th>音色</th><th>音源与波表</th><th>滤波</th><th>包络</th><th>调制</th><th>适合的效果</th></tr></thead><tbody>${list.map(s=>{const h=group&&s.c!==g?`<tr class="g"><td colspan="6">${esc(g=s.c)}</td></tr>`:"";return h+`<tr><td><b>${hl(s.n)}</b><span class="e">${hl(s.e)}</span>${sndSrc(s)}</td>${S_F.map(([k])=>`<td>${hl(s[k])}</td>`).join("")}</tr>`}).join("")}</tbody></table></div>`;
+}
+function vSounds(){
+  const cats=["全部",...new Set(SOUNDS.map(s=>s.c))], list=SOUNDS.filter(s=>sndCat==="全部"||s.c===sndCat);
+  const words=`<div class="tbl"><table><thead><tr><th>听感词</th><th>先动哪里</th></tr></thead><tbody>${SWORDS.map(w=>`<tr><td style="white-space:nowrap;font-weight:500">${esc(w[0])}</td><td>${esc(w[1])}</td></tr>`).join("")}</tbody></table></div>`;
+  return `<div>${isM()?'<a class="back" href="#ref">← 速查</a>':""}<h1>音色配方</h1><p class="lead">从 ${new Set(SOUNDS.map(s=>s.m)).size} 份手册里整理出的 ${SOUNDS.length} 个音色：用什么波表，调哪些参数，接什么效果。A、D、S、R 是包络的起音、衰减、保持、释放。“工程实测”读自工程文件，“建议起点”要用耳朵再调。</p></div>
+   <details class="card"><summary style="cursor:pointer;font-weight:500">听到一个形容词，先动哪个旋钮（plucky、snappy、juicy……）</summary><div style="margin-top:12px">${words}</div></details>
+   <div class="filters" role="group" aria-label="音色类别">${cats.map(c=>`<button data-snd="${c}" aria-pressed="${c===sndCat}">${c}${c==="全部"?"":" "+SOUNDS.filter(s=>s.c===c).length}</button>`).join("")}</div>
+   ${sndTable(list,null,sndCat==="全部")}`;
+}
 function vGloss(){
   return `<p class="lead">手册里反复出现的乐理和制作术语。</p><div class="tbl"><table><tbody>${GLOSS.map(g=>`<tr><td style="white-space:nowrap">${esc(g[0])}</td><td>${esc(g[1])}</td></tr>`).join("")}</tbody></table></div>`;
 }
@@ -701,11 +728,13 @@ function vSearch(q){
   const gs=GLOSS.filter(g=>g.some(hit)), cs=CHEATS.filter(c=>c.some(hit));
   const ss=SONGS.filter(s=>[s.t,s.a,s.al,s.feel,s.hear,s.harm,s.role,s.facts||"",...s.kw].some(hit));
   const sk=STUCK.filter(s=>JSON.stringify(s).toLowerCase().includes(ql));
-  const total=ms.length+ts.length+gs.length+cs.length+ss.length+sk.length;
+  const sn=SOUNDS.filter(s=>[s.n,s.e,s.c,s.o,s.f,s.v,s.d,s.x].some(hit));
+  const total=ms.length+ts.length+gs.length+cs.length+ss.length+sk.length+sn.length;
   const partial=isM()&&MANUALS.some(m=>!BODY[m.id]);
   return `<div><h1>搜索 “${esc(q)}”</h1><p class="lead">${total} 条结果${partial?" · 正文还在载入，稍后会补上全文匹配":""}</p></div>
   ${total?"":`<div class="empty">没有找到。试试设备名（Operator、Delay）、技巧（随机、和弦）或参数（Jump、Decay）。</div>`}
   ${sk.length?`<div class="res"><h3>卡点 · ${sk.length}</h3><div class="grid">${sk.map(s=>`<article class="card"><div class="top"><h3>${hl(s.title)}</h3>${statusPill(s)}</div><p>${esc(s.stuck.slice(0,70))}…</p><button class="chip" data-view="stuck">查看卡点与对策</button></article>`).join("")}</div></div>`:""}
+  ${sn.length?`<div class="res"><h3>音色配方 · ${sn.length}</h3>${sndTable(sn,hl)}</div>`:""}
   ${ms.length?`<div class="res"><h3>手册 · ${ms.length}</h3><div class="grid">${ms.map(m=>manualCard(m,snipOf(m))).join("")}</div></div>`:""}
   ${ss.length?`<div class="res"><h3>曲目 · ${ss.length}</h3><ol class="srows">${ss.map(x=>songRow(x,null,true)).join("")}</ol></div>`:""}
   ${ts.length?`<div class="res"><h3>技巧 · ${ts.length}</h3><div class="grid">${ts.map(t=>`<article class="card"><h3>${hl(t.name)}</h3><p>${hl(t.line)}</p><p style="font-size:13px;color:var(--muted)">${hl(t.how)}</p><button class="chip" data-tech="${t.id}">在技巧索引中查看</button></article>`).join("")}</div></div>`:""}
@@ -737,7 +766,7 @@ function vStyles(){
      <span class="gist">${esc(NEXT_STYLES.join(" · "))}</span></button>
   </div></section>
   <section><h2 style="margin:8px 0 10px">全部内容</h2><div class="links">
-    ${[["home","总览"],["manuals","全部手册"],["songs","曲目库"],["techniques","技巧索引"],["path","学习路线"]].map(([k,n])=>`<button data-view="${k}">${n}</button>`).join("")}
+    ${[["home","总览"],["manuals","全部手册"],["songs","曲目库"],["techniques","技巧索引"],["sounds","音色配方"],["path","学习路线"]].map(([k,n])=>`<button data-view="${k}">${n}</button>`).join("")}
   </div></section>`;
 }
 function mItem(m){
@@ -789,6 +818,7 @@ function devList(){if(!DEVS){const map={};MANUALS.forEach(m=>m.devices.forEach(d
 function mRef(){
   return dhead("#styles","全部风格","速查","做音乐时回查用。")+`<ul class="drill">
    ${row("#ref-devices","设备索引","某个设备在哪些手册里用过",devList().length)}
+   ${row("#sounds","音色配方","波表、参数和适合的效果",SOUNDS.length)}
    ${row("#ref-cheats","速查","常用数字和规则",CHEATS.length)}
    ${row("#ref-gloss","术语","乐理和制作术语解释",GLOSS.length)}</ul>`;
 }
@@ -851,7 +881,7 @@ function mRoute(h){
   return null;
 }
 function syncTabbar(h){
-  const cur=h.startsWith("s-")||h==="styles"||h==="home"||h===""?"styles":(h.startsWith("stuck")?"stuck":(/^(ref|dev-)/.test(h)?"ref":""));
+  const cur=h.startsWith("s-")||h==="styles"||h==="home"||h===""?"styles":(h.startsWith("stuck")?"stuck":(/^(ref|dev-|sounds)/.test(h)?"ref":""));
   document.querySelectorAll(".tabbar button").forEach(b=>b.setAttribute("aria-current",String(b.dataset.tab===cur)));
 }
 /* lazy manual bodies on mobile */
@@ -898,7 +928,7 @@ function render(){
   document.querySelectorAll("#viewNav button").forEach(b=>b.setAttribute("aria-current",String(!q&&b.dataset.view===v)));
   document.querySelectorAll("#styleNav button").forEach(b=>b.setAttribute("aria-current",String(!q&&v==="manuals"&&b.dataset.style===curStyle)));
   if(q){view.innerHTML=`<div class="wrap" style="max-width:none">${vSearch(q)}</div>`;return}
-  const fn={songs:vSongs,home:vHome,manuals:vManuals,techniques:()=>vTech(focusTech),path:vPath,stuck:vStuck,ref:vRef,add:vAdd}[v];
+  const fn={songs:vSongs,home:vHome,manuals:vManuals,techniques:()=>vTech(focusTech),sounds:vSounds,path:vPath,stuck:vStuck,ref:vRef,add:vAdd}[v];
   view.innerHTML=`<div class="wrap" style="max-width:none">${fn()}</div>`;
   if(v==="home")startPlayhead(); else clearInterval(phTimer);
   if(v==="techniques"&&focusTech){const el=document.getElementById("t-"+focusTech);if(el)el.scrollIntoView({block:"center"});focusTech=null}
@@ -921,6 +951,7 @@ document.addEventListener("click",e=>{
   if(b.dataset.stab){styleTab=b.dataset.stab;const seg=document.querySelector(".seg");const y=seg?seg.getBoundingClientRect().top+scrollY-60:0;render.keepY=true;render();if(scrollY>y)scrollTo(0,Math.max(0,y));return}
   if(b.dataset.heard){const id=b.dataset.heard;heard[id]=!heard[id];if(!heard[id])delete heard[id];try{localStorage.setItem("atlas-heard",JSON.stringify(heard))}catch(e){}
     document.querySelectorAll(`[data-heard="${id}"]`).forEach(x=>{x.setAttribute("aria-pressed",String(!!heard[id]));x.textContent=heard[id]?"✓ 已听":"标记已听"});if(/^#(songs|song\/)/.test(location.hash)){const y=scrollY;render();scrollTo(0,y)}return}
+  if(b.dataset.snd){sndCat=b.dataset.snd;const y=scrollY;render();scrollTo(0,y);return}
   if(b.dataset.reftab){refTab=b.dataset.reftab;render();return}
   if(b.dataset.role!==undefined){songRole=b.dataset.role;render();return}
   if(b.dataset.kw!==undefined){songKw=b.dataset.kw&&songKw!==b.dataset.kw?b.dataset.kw:null;document.getElementById("q").value="";if(location.hash!=="#songs")location.hash="songs";else render();return}
@@ -945,6 +976,7 @@ async function boot(){
   view.innerHTML='<div class="empty">正在载入…</div>';
   try{
     await Promise.all(["data/catalog.js","data/songs.js","data/stuck.js"].map(loadScript));
+    await loadScript("data/sounds.js").catch(()=>{});const snd=window.ATLAS.sounds||{};SOUNDS=snd.list||[];SWORDS=snd.words||[];
     const cat=window.ATLAS.catalog,songs=window.ATLAS.songs,stuck=window.ATLAS.stuck;
     ({styles:STYLES,nextStyles:NEXT_STYLES,manuals:MANUALS,techniques:TECH,path:PATH,listen:LISTEN,cheats:CHEATS,glossary:GLOSS}=cat);
     SONGS=songs.songs;AUDIO=songs.audio||{};STUCK=stuck.entries||[];

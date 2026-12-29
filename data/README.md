@@ -15,6 +15,7 @@
 | `data/manuals/<id>.js` | 每份手册的 Markdown 全文，写成 `(window.ATLAS_MD=window.ATLAS_MD\|\|{})["<id>"]="…";`，文件名和 `manuals[].id` 一致 |
 | `data/songs.js` | 曲目库 `songs`，以及可试听、可下载的音频清单 `audio`（以曲目 id 为键） |
 | `data/stuck.js` | 卡点与对策 `entries` |
+| `data/sounds.js` | 音色配方表：`list` 每行一个音色（`c` 类别、`n` 名称、`e` 听感、`o` 音源与波表、`f` 滤波、`v` 包络、`d` 调制、`x` 适合的效果、`m` 出处手册 id、`k` 可信度 p 工程实测 / t 教程口述 / n 建议起点），`words` 是听感词对照 |
 | `audio/<曲目 id>/` | 音频文件，供页面播放。单个文件不超过 15 MB，整首用 MP3 320 kbps |
 | `audio/<曲目 id>/<文件>.b64.js` | 同一音频的 base64 副本，下载时用（查看器里读不到二进制文件）。写成 `(window.ATLAS_BIN=window.ATLAS_BIN\|\|{})["<音频路径>"]="…";`。base64 会大约多出三分之一，整首 MP3 约 12.8 MB，仍在 15 MB 以内 |
 
@@ -31,6 +32,8 @@
 **给曲目加音频**：把文件放到 `audio/<曲目 id>/`，同时生成它的 `.b64.js` 副本，再在 `songs.js` 的 `audio` 里以曲目 id 为键登记 `song` 和 `files`（`path`、`name`、`label`、`note`、`mb`、`play`）。下载时会打包成 zip。
 
 **加一个卡点**：在 `stuck.js` 的 `entries` 里加一条。必填：`id`、`date`、`status`（open / doing / done）、`kinds`、`title`、`where`、`stuck`、`tried`、`triedCost`、`diag`、`now`、`future`、`manuals`、`tech`。可选：`checks`、`explain`、`prep`、`plan`、`vocab`、`ref`、`arr`。
+
+**加一个音色**：在 `sounds.js` 的 `list` 里加一条，字段见上表；加新手册时，把里面有具体参数的音色一起补进来。
 
 **加一个新风格**：在 `catalog.js` 的 `styles` 里加一条（`id`、`name`、`status`、`gist`、`traits`），并把它从 `nextStyles` 里移出去。
 
