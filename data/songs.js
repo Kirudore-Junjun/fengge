@@ -6092,6 +6092,38 @@ window.ATLAS=window.ATLAS||{}; ATLAS.songs={
     "every-other-dominant"
    ],
    "facts": "Jaron Lopez \u6559\u7a0b\u91cc\u7684\u793a\u8303\u6bb5\u843d\uff0c\u4e0d\u662f\u6b63\u5f0f\u53d1\u884c\u66f2\u76ee\uff1a32 \u5c0f\u8282\u7ea6 48 \u79d2\uff08\u6309 8 \u5c0f\u8282 12 \u79d2\u63a8\u7b97\u7ea6 160 BPM\uff09\u3002\u89c6\u9891\u6ca1\u6709\u622a\u56fe\uff1b\u9644\u5e26 MIDI \u91cc Cm11\u3001Dm11 \u7684\u6392\u5217\u6309\u5b57\u5e55\uff0cFm11\u3001Gm11\u3001G7\u266f5\u266f9 \u7684\u6392\u5217\u548c\u65cb\u5f8b\u3001\u8d1d\u65af\u3001\u5409\u4ed6\u662f\u7b14\u8bb0\u6309\u539f\u5219\u8bbe\u8ba1\u7684\uff0c\u9f13\u662f\u5360\u4f4d\u7684\u3002"
+  },
+  {
+   "id": "groove-seq-study",
+   "t": "\u5f8b\u52a8\u5e8f\u5217 \u00b7 \u5206\u6b65\u8bd5\u542c",
+   "a": "\u98ce\u683c\u56fe\u8c31\u7ec3\u4e60",
+   "al": "Rossi. / Chris Stussy \u624b\u518c\uff08\u7b14\u8bb0\u9644\u5e26\uff09",
+   "y": null,
+   "style": "minimal-house",
+   "role": "\u8ddf\u505a\u5de5\u7a0b",
+   "src": [
+    "groove-seq"
+   ],
+   "feel": "\u540c\u4e00\u53e5\u8bdd\u4ece\u95f7\u5230\u4eae\uff0c\u518d\u4ece\u4e00\u4e2a\u4eba\u8bf4\u53d8\u6210\u56db\u4e2a\u4eba\u62a2\u7740\u63a5\u3002",
+   "hear": "0:00 \u6ee4\u6ce2\u5173\u7740\uff1b0:04 \u52a0\u6ee4\u6ce2\u5305\u7edc\uff1b0:07 \u7436\u97f3\u5668\u968f\u673a\u516b\u5ea6\uff1b0:15 \u52a0\u56de\u58f0\uff1b0:22 \u95ee\u7b54 + \u9f13\uff1b0:30 \u5de6\u53f3\u968f\u673a\u6ee4\u6ce2\uff0c\u540e\u534a\u5171\u632f\u62ac\u9ad8\uff1b0:37 \u6ee4\u6ce2\u5173\u3001\u5305\u7edc\u62c9\u957f\uff1b0:44 \u56db\u6761\u5168\u4e0a\u3002",
+   "harm": "A \u5c0f\u8c03\u4e94\u58f0\uff0c\u52a0\u4e00\u4e2a\u7ecf\u8fc7\u7684 B\uff1b\u6ca1\u6709\u548c\u5f26\u8fdb\u884c",
+   "kw": [
+    "\u968f\u673a\u516b\u5ea6",
+    "\u62e8\u5f26",
+    "\u547c\u5e94",
+    "\u5de6\u53f3\u968f\u673a\u6ee4\u6ce2",
+    "A \u5c0f\u8c03",
+    "130 BPM"
+   ],
+   "tech": [
+    "pluck-closed-filter",
+    "arp-random-octave",
+    "time-slot-relay",
+    "stereo-sh-filter",
+    "two-state-automation",
+    "osc-fifth"
+   ],
+   "facts": "\u7b14\u8bb0\u81ea\u5df1\u5199\u7684\u7ec3\u4e60\u6750\u6599\uff0c\u6ca1\u6709\u4f7f\u7528\u6559\u7a0b\u5de5\u7a0b\u91cc\u7684\u65cb\u5f8b\u6216\u91c7\u6837\u3002130 BPM\uff0c32 \u5c0f\u8282\uff1b\u6e32\u67d3\u662f\u7b80\u6613\u5408\u6210\u3002MIDI \u6700\u540e\u4e00\u6bb5\u662f\u6ca1\u8fc7\u7436\u97f3\u5668\u7684\u539f\u59cb\u53e5\u5b50\uff0c\u53ef\u4ee5\u76f4\u63a5\u5582\u7ed9\u81ea\u5df1\u7684\u7436\u97f3\u5668\u3002"
   }
  ],
  "audio": {
@@ -6743,6 +6775,27 @@ window.ATLAS=window.ATLAS||{}; ATLAS.songs={
      "name": "Vibey recipe - voicing study.mid",
      "label": "\u8d28\u611f\u4e0e\u70df\u5e55\u5bf9\u7167 MIDI",
      "note": "MIDI \u00b7 Cm11 \u4e09\u79cd\u6392\u5217 + Cm11 \u2192 Dm11 \u4e24\u79cd\u505a\u6cd5",
+     "mb": 0.01,
+     "play": false
+    }
+   ]
+  },
+  "groove-seq-study": {
+   "song": "Groove sequence - step by step (study)",
+   "files": [
+    {
+     "path": "audio/groove-seq-study/groove-seq-study.mp3",
+     "name": "Groove sequence - study render.mp3",
+     "label": "\u516b\u6bb5\u5206\u6b65\u8bd5\u542c\uff08\u7b80\u6613\u5408\u6210\u6e32\u67d3\uff09",
+     "note": "MP3 192 kbps \u00b7 32 \u5c0f\u8282 \u00b7 \u7ea6 1 \u5206 02 \u79d2",
+     "mb": 1.49,
+     "play": true
+    },
+    {
+     "path": "audio/groove-seq-study/groove-seq-study.mid",
+     "name": "Groove sequence study.mid",
+     "label": "\u56db\u6761\u5e8f\u5217 MIDI + \u539f\u59cb\u53e5\u5b50",
+     "note": "MIDI \u00b7 130 BPM \u00b7 \u6bcf\u6bb5\u6709 marker",
      "mb": 0.01,
      "play": false
     }
