@@ -6259,6 +6259,71 @@ window.ATLAS=window.ATLAS||{}; ATLAS.songs={
     "level-match"
    ],
    "facts": "\u9f13\u3001\u8d1d\u65af\u3001\u548c\u5f26\u548c\u65cb\u5f8b\u90fd\u662f\u4ee3\u7801\u5408\u6210\uff0c\u6ca1\u6709\u4f7f\u7528\u8bfe\u7a0b\u91cc\u7684\u4efb\u4f55\u58f0\u97f3\u3002\u524d 11 \u6bb5\u5df2\u5bf9\u9f50\u5230\u540c\u6837\u54cd\u5ea6\uff0c\u5dee\u522b\u6765\u81ea\u5904\u7406\u672c\u8eab\uff1b\u6700\u540e\u4e00\u6bb5\u4fdd\u7559\u771f\u5b9e\u54cd\u5ea6\uff0c\u8bf7\u5148\u628a\u97f3\u91cf\u8c03\u4f4e\u3002"
+  },
+  {
+   "id": "tips-ab-study",
+   "t": "\u5341\u62db A/B \u00b7 \u5bf9\u7167\u8bd5\u542c",
+   "a": "\u98ce\u683c\u56fe\u8c31\u7ec3\u4e60",
+   "al": "\u5341\u62db\u5236\u4f5c\u5de7\u601d\u624b\u518c\uff08\u7b14\u8bb0\u9644\u5e26\uff09",
+   "y": null,
+   "style": "base",
+   "role": "\u8ddf\u505a\u5de5\u7a0b",
+   "src": [
+    "tape-notes-2026"
+   ],
+   "feel": "\u540c\u6837\u7684\u97f3\uff0c\u6362\u4e00\u79cd\u5f55\u6cd5\u6216\u6446\u6cd5\uff0c\u5c31\u6362\u4e86\u4e00\u4e2a\u4eba\u3002",
+   "hear": "0:00 \u5168\u90e8\u5bf9\u9f50\uff1b0:11 \u5404\u58f0\u90e8\u4e0d\u540c\u5ef6\u8fdf\uff1b0:22 \u5ef6\u8fdf\u653e\u5927 2.5 \u500d\uff1b0:33 \u6162\u4e00\u500d\u3001\u4f4e\u516b\u5ea6\u5f39\uff1b0:42 \u52a0\u901f\u4ee5\u540e\uff1b0:48 \u540c\u4e00\u53e5\u6b63\u5e38\u5f39\uff1b0:53 \u4e00\u5200\u5409\u4ed6\uff1b1:00 LFO \u5207\u7247\uff1b1:08 \u52a0\u4e0a\u7528\u5b83\u505a\u7684\u9572\u548c\u9f13\uff1b1:15 \u5355\u58f0\u9053\uff1b1:22 \u4e00\u4fa7\u665a 11 \u6beb\u79d2\u62c9\u5bbd\uff1b1:28 \u4e00\u6761\u4e3b\u5531\uff1b1:36 \u52a0 double\uff1b1:44 \u52a0\u4e24\u4fa7\u6c14\u58f0\u3002\u6234\u8033\u673a\u542c\u3002",
+   "harm": "\u5f8b\u52a8\u6bb5\u662f D \u5c0f\u8c03\u4e00\u4e2a\u548c\u5f26\u6765\u56de\uff1b\u5176\u4f59\u662f\u5355\u53e5\u7d20\u6750",
+   "kw": [
+    "A/B",
+    "\u5ef6\u8fdf",
+    "\u534a\u901f",
+    "\u91cd\u91c7\u6837",
+    "\u62c9\u5bbd",
+    "double",
+    "\u6c14\u58f0"
+   ],
+   "tech": [
+    "latency-groove",
+    "half-speed-record",
+    "one-chop-three-jobs",
+    "mono-reset-widen",
+    "double-as-dissociation",
+    "whisper-sides"
+   ],
+   "facts": "\u5168\u90e8\u7531\u4ee3\u7801\u5408\u6210\uff0c\u65cb\u5f8b\u662f\u7b14\u8bb0\u81ea\u5df1\u5199\u7684\uff0c\u6ca1\u6709\u4f7f\u7528\u89c6\u9891\u6216\u539f\u66f2\u7684\u58f0\u97f3\uff1b\u4eba\u58f0\u662f\u5408\u6210\u7684\u5047\u58f0\u97f3\u3002\u5ef6\u8fdf\u6570\u503c\u53d6\u81ea\u89c6\u9891\uff0c\u6309 44.1 kHz \u64ad\u653e\u3002"
+  },
+  {
+   "id": "theory-live12-study",
+   "t": "Live 12 \u4e50\u7406\u5165\u95e8 \u00b7 \u5206\u6b65\u7d20\u6750",
+   "a": "\u98ce\u683c\u56fe\u8c31\u7ec3\u4e60",
+   "al": "Live 12 \u4e50\u7406\u5165\u95e8\u624b\u518c\uff08\u7b14\u8bb0\u9644\u5e26\uff09",
+   "y": null,
+   "style": "base",
+   "role": "\u8ddf\u505a\u5de5\u7a0b",
+   "src": [
+    "theory-live12"
+   ],
+   "feel": "\u4ece\u4e24\u4ef6\u9f13\u5f00\u59cb\uff0c\u4e00\u6b65\u4e00\u6b65\u53d8\u6210\u4e00\u5c0f\u6bb5\u97f3\u4e50\u3002",
+   "hear": "0:00 \u9aa8\u67b6\uff1b0:05 \u52a0\u95ed\u9572\uff1b0:10 \u5f00\u9572\uff1b0:15 \u6b21\u8981\u51fb\u6253\uff1b0:20 C \u5927\u8c03\u4e03\u4e2a\u548c\u5f26\uff1b0:30 \u5927\u4e09\u53d8\u5c0f\u4e09\uff08C\u3001D\uff09\uff1b0:35 I\u2013V\u2013vi\u2013IV\uff1b0:45 vi\u2013IV\u2013I\u2013V\uff1b0:55 \u8d70\u6700\u8fd1\u7684\u8def\uff1b1:05 \u4e03\u548c\u5f26\u52a0\u8282\u594f\uff1b1:15 \u5927\u4e03\u3001\u5c0f\u4e03\u3001\u5c5e\u4e03\u3002",
+   "harm": "C \u5927\u8c03\uff1aI\u2013V\u2013vi\u2013IV \u4e0e vi\u2013IV\u2013I\u2013V",
+   "kw": [
+    "\u4e50\u7406",
+    "\u9f13\u578b",
+    "MIDI",
+    "\u548c\u5f26\u8fdb\u884c",
+    "\u4e03\u548c\u5f26",
+    "95 BPM"
+   ],
+   "tech": [
+    "beat-four-passes",
+    "skip-one-chords",
+    "third-decides",
+    "rotate-progression",
+    "seventh-from-root",
+    "nearest-voice-leading"
+   ],
+   "facts": "\u7b14\u8bb0\u81ea\u5df1\u5199\u7684\u7ec3\u4e60\u6750\u6599\uff0c\u4e0d\u662f\u8bfe\u7a0b\u6587\u4ef6\u300295 BPM\uff0c33 \u5c0f\u8282\uff1b\u6e32\u67d3\u662f\u7b80\u6613\u5408\u6210\u3002\u9f13\u7684 MIDI \u7528 C1 \u5e95\u9f13\u3001D1 \u519b\u9f13\u3001F\u266f1 \u95ed\u9572\u3001A\u266f1 \u5f00\u9572\uff08Live \u7f16\u53f7\uff09\uff0c\u62d6\u5230 Drum Rack \u4e0a\u5373\u53ef\u3002"
   }
  ],
  "audio": {
@@ -7001,6 +7066,40 @@ window.ATLAS=window.ATLAS||{}; ATLAS.songs={
      "note": "MP3 192 kbps \u00b7 \u7ea6 1 \u5206 42 \u79d2 \u00b7 \u6700\u540e\u4e00\u6bb5\u4f1a\u53d8\u5927\u58f0",
      "mb": 2.45,
      "play": true
+    }
+   ]
+  },
+  "tips-ab-study": {
+   "song": "Ten tips AB (study)",
+   "files": [
+    {
+     "path": "audio/tips-ab-study/tips-ab-study.mp3",
+     "name": "Ten tips AB - study render.mp3",
+     "label": "\u5341\u56db\u6bb5\u5bf9\u7167\uff08\u4ee3\u7801\u5408\u6210\uff09",
+     "note": "MP3 192 kbps \u00b7 \u7ea6 1 \u5206 52 \u79d2 \u00b7 \u5efa\u8bae\u6234\u8033\u673a",
+     "mb": 2.68,
+     "play": true
+    }
+   ]
+  },
+  "theory-live12-study": {
+   "song": "Live 12 theory basics (study)",
+   "files": [
+    {
+     "path": "audio/theory-live12-study/theory-live12-study.mp3",
+     "name": "Live 12 theory - study render.mp3",
+     "label": "\u5341\u4e00\u6bb5\u5206\u6b65\u8bd5\u542c\uff08\u7b80\u6613\u5408\u6210\uff09",
+     "note": "MP3 192 kbps \u00b7 33 \u5c0f\u8282 \u00b7 \u7ea6 1 \u5206 23 \u79d2",
+     "mb": 2.0,
+     "play": true
+    },
+    {
+     "path": "audio/theory-live12-study/theory-live12-study.mid",
+     "name": "Live 12 theory study.mid",
+     "label": "MIDI\uff08Drums / Chords / Bass \u4e09\u8f68\uff09",
+     "note": "MIDI \u00b7 95 BPM \u00b7 \u6bcf\u6bb5\u6709 marker",
+     "mb": 0.01,
+     "play": false
     }
    ]
   }
